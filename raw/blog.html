@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fixthisaplliance</title>
+    <meta name="description" content="We specialize in reliable, affordable, and expert home appliance repair services. Whether it's your refrigerator, washing machine, air conditioner, oven, or small kitchen appliances, we bring them back to life — so you don't have to spend a fortune replacing them.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Modern Blog Card Styles */
+        .blog-section {
+            padding: 60px 0;
+            background-color: #f9f9f9;
+        }
+
+        .blog-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #333;
+        }
+
+        .blog-posts-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .blog-card {
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        .blog-card-image-link {
+            display: block;
+            overflow: hidden;
+        }
+
+        .blog-card-image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+        
+        .blog-card:hover .blog-card-image {
+            transform: scale(1.05);
+        }
+
+        .blog-card-content {
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .blog-card-header {
+            margin-bottom: 10px;
+        }
+
+        .blog-card-category {
+            background-color: #eef2ff; /* A light, modern color */
+            color: #4f46e5; /* A matching darker color */
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .blog-card-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            margin: 0 0 15px 0;
+            line-height: 1.3;
+        }
+
+        .blog-card-title a {
+            color: #222;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .blog-card-title a:hover {
+            color: #0056b3;
+        }
+
+        .blog-card-excerpt {
+            font-size: 0.95rem;
+            color: #666;
+            line-height: 1.6;
+            flex-grow: 1; /* Pushes footer to the bottom */
+            margin-bottom: 20px;
+        }
+
+        .blog-card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #f0f0f0;
+            padding-top: 15px;
+            margin-top: auto; /* Pushes footer to the bottom */
+        }
+
+        .blog-card-date {
+            font-size: 0.85rem;
+            color: #888;
+        }
+
+        .blog-card-read-more {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #0056b3;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .blog-card-read-more:hover {
+            color: #003d82;
+        }
+
+        @media (max-width: 768px) {
+            .blog-posts-container {
+                grid-template-columns: 1fr;
+            }
+
+            .blog-detail-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="https://ext.same-assets.com/2243955077/1312238894.png" alt="Your Home Appliance Logo">
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="#who-we-are" class="nav-link">About Us</a></li>
+                    <li><a href="#footer" class="nav-link">Contact Us</a></li>
+                    <li><a href="book.html" class="nav-link">Book Online</a></li>
+                    <li><a href="/blogs" class="nav-link active">Blog</a></li>
+                </ul>
+            </nav>
+             
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+    <!-- Floating Phone Contact Button -->
+    <a href="#" data-phone="6165551234" class="phone-fab" aria-label="Copy phone number to clipboard">
+        <img src="https://ext.same-assets.com/2243955077/1508244394.svg" alt="Phone Icon">
+        <span>Contact Us</span>
+    </a>
+
+    <!-- Add side navigation -->
+    <div class="overlay"></div>
+    <nav class="side-nav">
+        <ul class="side-nav-list">
+            <li><a href="index.html" class="side-nav-link">Home</a></li>
+            <li><a href="#who-we-are" class="side-nav-link">About Us</a></li>
+            <li><a href="#footer" class="side-nav-link">Contact Us</a></li>
+            <li><a href="book.html" class="side-nav-link">Book Online</a></li>
+            <li><a href="privacy.html" class="side-nav-link">Privacy Policy</a></li>
+            <li><a href="accessibility.html" class="side-nav-link">Accessibility Statement</a></li>
+            <li><a href="terms.html" class="side-nav-link">Terms & Conditions</a></li>
+            <li><a href="refund.html" class="side-nav-link">Refund Policy</a></li>
+            <li><a href="/blogs" class="side-nav-link">Blog</a></li>
+        </ul>
+    </nav>
+
+    <!-- Blog List Section -->
+    <section class="blog-section">
+        <div class="container">
+            <h1 class="blog-title">Our Blog</h1>
+            <!-- This container will be populated with blog posts by script.js -->
+            <div class="blog-posts-container"></div>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
