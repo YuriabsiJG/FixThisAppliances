@@ -184,6 +184,64 @@ body {
     z-index: 2;
 }
 
+.hero-info-box {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 32px;
+    margin: 24px 0 48px; /* Added bottom margin */
+    padding: 24px 32px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+    backdrop-filter: blur(6px);
+    border: 1.5px solid rgba(255,255,255,0.25);
+    position: relative;
+    z-index: 2;
+}
+
+.hero-info-box .info-item {
+    flex: 1 1 0;
+    text-align: center;
+    color: #fff;
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-info-box .info-icon {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 12px;
+    filter: drop-shadow(0 2px 8px rgba(0,0,0,0.10));
+}
+
+.hero-info-box h3 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #fff;
+    letter-spacing: 0.5px;
+}
+
+.hero-info-box p {
+    font-size: 0.98rem;
+    color: #eaeaea;
+    margin-bottom: 0;
+}
+
+@media (max-width: 900px) {
+    .hero-info-box {
+        flex-direction: column;
+        gap: 18px;
+        padding: 18px 10px;
+    }
+    .hero-info-box .info-item {
+        padding: 0;
+    }
+}
+
 .hero-title {
     font-family: 'Playfair Display', serif;
     font-size: clamp(2.5rem, 6vw, 4.5rem);
@@ -192,10 +250,8 @@ body {
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
     line-height: 1.2;
     letter-spacing: 1px;
-    margin-bottom: 2rem; /* Adds space below the hero title */
-}
-
-/* Who We Are Section */
+    margin: 7rem 0 2rem; /* Increased top margin to 6rem */
+}/* Who We Are Section */
 .who-we-are {
     background: #045bac;
     padding: 60px 0;
